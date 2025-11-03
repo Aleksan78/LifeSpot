@@ -1,0 +1,72 @@
+﻿<!DOCTYPE HTML>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>LifeSport</title>
+    <!--style>
+        /* Свойства стиля элемента. Подробнее о них в модуле по CSS */
+        .block {
+            border: 2px solid black;
+            background-color: azure;
+            padding: 10px;
+        }
+               /* Свойства стиля элемента. Подробнее о них - в модуле по CSS */
+       .bordered {
+           border: 2px solid black;
+           background-color:azure;
+           padding: 10px;
+    </style-->
+    <link href="../Static/CSS/index.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+    <header id="header-index">
+        <!--Заголовок страницы-->
+        <h1>LifeSpot - прямые трансляции с улиц</h1>
+        <!--Параграф-->
+        <p>Покажем, что происходит прямо сейчас</p>
+        <!-- Поле поиска -->
+        <input type="text" id="search" placeholder="Поиск трансляций...">
+    </header>
+    <div class="navbar">
+        <!--Сайд-бар страницы-->
+        <aside id="sidebar">
+            <div class="navbar">
+                <a href="/"><p>Все трансляции</p></a>
+                <a href="/"><p>О проекте</p></a>
+            </div>
+        </aside>
+    </div>
+    <div class="bordered">
+        <!--Заголовок страницы-->
+        <!--h1 style="color: red">LifeSport - прямые трансляции с улиц</h1-->
+        <!--<h1>LifeSport - прямые трансляции с улиц</h1>-->
+        <!--Параграф-->
+        <!--<p>Покажем, что происходит прямо сейчас</p>-->
+        <!--Кнопки, обернутые в ссылки-->
+        <!--<a href="https://www.youtube.com/watch?v=Vn28Tk_uuq0"><button>Москва</button></a-->
+        <!--a href="https://www.youtube.com/watch?v=GSmCh4DrbWY"><button>Нью-Йорк</button></a-->
+        <!--a href="https://www.youtube.com/watch?v=JplMzss6_YE&ab_channel=WokiliWanders"><button>Лондон</button></a>-->
+        <!--Нью-Йорк-->
+        <div class="video-container">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/4Pt5zdmZ520?si=WZwtVy6rIQjsU1ju" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <!--<iframe width="560" height="315" src="https://www.youtube.com/embed/srlpC5tmhYs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>-->
+            <h3 class="video-title">Нью-Йорк, Центральный Парк</h3>
+        </div>
+        <!--Санкт-Петербург-->
+        <div class="video-container">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/UaV9T7wkrvs?si=Kkqy1Ce_34A_fB1P" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <!--<iframe width="560" height="315" src="https://www.youtube.com/embed/wCcMcaiRbhM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>-->
+            <h3 class="video-title">Санкт-Петербург за два дня</h3>
+        </div>
+        <!--Лондон-->
+        <div class="video-container">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/JplMzss6_YE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            <h3 class="video-title">Лондон, автобусный маршрут</h3>
+        </div>
+    </div>
+    <footer>
+        <p>LifeSpot - все права защищены</p>
+        <p>Связаться с нами: contact@lifespot.ru</p>
+    </footer>
+</body>
+</html>
